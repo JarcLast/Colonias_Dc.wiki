@@ -1,6 +1,6 @@
 # Bienvenido a Colonias DC 
 
-# Actualizacion 1.0.3 Actualizacion de Primavera
+# Actualizacion 1.0.3 Actualizacion de Primavera (Aun falta por subir)
 
 
 
