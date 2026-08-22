@@ -1,1 +1,3 @@
-Welcome to the Colonias_Dc wiki!
+# Bienvenido a Colonias DC
+
+Algun dia la corupcion End pagara por todo!
