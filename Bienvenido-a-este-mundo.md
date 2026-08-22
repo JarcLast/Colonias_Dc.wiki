@@ -2,4 +2,6 @@
 
 Algun dia la corupcion End pagara por todo!
 
-Este mod planea expandir contenido de diferentes areas, agregando cosas nuevas de paso.
+Este mod planea expandir contenido de diferentes areas, agregando cosas nuevas de paso, actualmente el contenido es poco, esto debido a que el mod es muu reciente.
+
+Espero su total apoyo, podre seguir trabajando en el proyecto siempre que este motivado, su apoyo es muy importante, informenme de errores y diganme que tal les parece ciertas areas.
