@@ -18,7 +18,7 @@ Mesa de Tintoreria: (nuevo)
 
 Aqui es donde se realizaran difentes variantes de bloques, necesitaras viales de tinte, faciles de crear pero que clasifican exactamente que tonalidad quieres de tus bloques.
 
-### Material relacionado:
+Material relacionado:
 
 🔹 Vial de tintes oscuros (nuevo)
 
