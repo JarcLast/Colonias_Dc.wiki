@@ -37,7 +37,7 @@ Creado a partir de 1 de arena y 3 de grava, actualmente su unica funcion es para
   
 <details>
 
- Material relacionado:
+Material relacionado:
 
 🔹 Maestria en Geologia
 
