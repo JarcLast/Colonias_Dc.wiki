@@ -25,7 +25,7 @@ Material relacionado:
 
 🔹 Vial de tintes oscuros (nuevo)
 
-Se crea con cuatro tintes y madera, coloca rojo, azul, verde, negro y un vial, crearas el vial de tintes oscuros, actualmente solo crea las variantes de suelo oscuro, combinando con Arena con grava y este producto.
+Se crea con cuatro tintes y madera, coloca rojo, azul, verde, negro y un vial, crearas el vial de tintes oscuros, actualmente solo crea las variantes de suelo oscuro, combinando con Arena con grava y este producto para crearlos.
 
 🔹 Arena con grava (nuevo)
 
