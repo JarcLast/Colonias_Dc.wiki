@@ -13,7 +13,7 @@
 5. Se añadio el effecto Invasor experimentado - EFECTOSS
 
 
-# Mesa de Tintoreria: (nuevo)
+Mesa de Tintoreria: (nuevo)
 <details>
 
 Aqui es donde se realizaran difentes variantes de bloques, necesitaras viales de tinte, faciles de crear pero que clasifican exactamente que tonalidad quieres de tus bloques.
