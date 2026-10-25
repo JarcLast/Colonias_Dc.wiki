@@ -6,13 +6,13 @@
 
 ### Lista de cosas nuevas: 
 
-1. Se añadio la mesa de trabajo Tintoreria -TINTORERIA
-2. Se añadio 13 variantes de suelo oscuro (mesa de tintoreria) - TINTORERIA
-3. Se añadio el encantamiento Toque de la primavera - ENCANTAMIENTOS
-4. Se añadieron 8 nuevas flores -ENCANTAMIENTOS
-5. Se añadio el effecto Invasor experimentado - EFECTOS
-6. Se añadio el efecto Flor de Rio -EFECTOS 
-7- Se añadio el efecto Calcificado -EFECTOS
+1. Nueva flora en el desierto (Carrizales y Lentejas de Agua)
+2. Lodo Oscuro
+3. Set de Armadura 
+4. Entidad Olvidada
+5. Mineral 119
+6. Comerciante Errante
+7- Nuevos Crafteos en la Mesa de Tintoreria
 
 
 # Mesa de Tintoreria: (nuevo)
@@ -23,15 +23,30 @@ Aqui es donde se realizaran difentes variantes de bloques, necesitaras viales de
 
 Material relacionado:
 
-🔹 Vial de tintes oscuros (nuevo)
+🔹 Vial de tintes oscuros 
 
-Se crea con cuatro tintes y madera, coloca rojo, azul, verde, negro y un vial, crearas el vial de tintes oscuros, actualmente solo crea las variantes de suelo oscuro, combinando con Arena con grava y este producto para crearlos.
+Se crea con cuatro tintes y madera, coloca rojo, azul, verde, negro y un vial, crearas el vial de tintes oscuros
 
-🔹 Arena con grava (nuevo)
+Se crea suelos oscuros con Arena con Grava
+
+Se pueden teñir con Azul, Gris, Morado, Azul, Verde y Cafe, las siguientes variantes: (Nuevo)
+-Lana blanca
+-Terracota
+-Vela
+-Cama
+-Estandarte
+-Si se utiliza con roca extra y ladrillo extra crea las variantes de todos sus colores.
+
+🔹 Barniz 
+
+Creado a partir de Savia del Desierto y redstone
+se utiliza para barnizar tablones de robles, tiene una variante para la estanteria de libros, se crea con su propia madera barnizada y tres libros.
+
+🔹 Arena con grava 
 
 Creado a partir de 1 de arena y 3 de grava, actualmente su unica funcion es para crear bloques en la mesa de Tintoreria, tambien puede colocarse en el suelo, tiene una textura retro, similar a los bloques antiguos de Minecraft.
 
-🔹 Suelos osacuros, actualmente 13 variantes. (nuevo)
+🔹 Suelos osacuros, actualmente 13 variantes. 
 
 </details>
 
@@ -56,21 +71,22 @@ Obtenibles:
 - Esmeralda
 - Diamante
 
-🔹Toque de la primavera (nuevo)
+🔹Toque de la primavera 
 
 Este encantamiento es exclusivo de la azada, funciona de manera interactiva con el bloque de podzol de Minecraft Vanilla, ahora podras con el encantamiento harar el bloque como lo haces con la tierra, al colocar polvo de hueso conseguiras flores del juego y ademas de 8 variantes unicas solo obtenibles de este metodo, estas dan mas tintes de lo normal y dos de ellas dan liquidos especiales.
 
 Obtenibles:
 
  > Colonias Dc
-- Rosal rosa (nuevo)
-- Rosal amarilla (nuevo)
-- Arbusto de Sardonix (nuevo)
-- Plumero morado (nuevo)
-- Plumero rojo (nuevo)
-- Arbusto florecido (nuevo)
-- Pequeña flor de rio (nuevo)
-- Flor de la pradera (nuevo)
+- Rosal rosa 
+- Rosal amarilla 
+- Arbusto de Sardonix 
+- Plumero morado 
+- Plumero rojo 
+- Arbusto florecido 
+- Pequeña flor de rio 
+- Flor de la pradera 
+- Carrizales (Nuevo)
 
  > Minecraft Vanilla
 - Girasol
@@ -99,7 +115,7 @@ Obtenibles:
 
 Material relacionado:
 
-🔹 Invasor Experimentado (nuevo)
+🔹 Invasor Experimentado
 
 Realizado como cualquier pocion, solo que esta necesita un hongo carmesi, su principal funcion es hacerte mas fuerte en el Nether, ademas que te da inmunidad total al efecto Wither, pero atento, solo funciona en el Nether. Actualmente existe 3 variables de esta, la primera es la normal, te da fuerza contra entidades del Nether y velocidad, la variante "furioso" te da fuerza extra y la variante "Tactico" te da mas velocidad, son creadas diferentes, con redstone despues de la pocion normal para el estado furioso y piedra brillante para el tactico. El efecto dura 8 min en general.
 
@@ -110,13 +126,13 @@ Obtenibles de todos los efectos:
 - Pocion consumible
 
 
-🔹 Calcificado (nuevo)
+🔹 Calcificado
 
 Se obtiene de una infusion de calcio y viales, asi mismo la infucion de calcio se consigue con savia del desierto y leche, la savia del desierto se consigue con 3 arbustos florecidos, 3 frascos para muestras y una botella de vidrio. Una vez conseguido la infusion de calcio basta con colocar viales vacios para crear la dosis de calcio.
 
 Al usarla, quitara todos los efectos negativos al instante, ademas de generar inmunidad a estos por 30s
 
-🔹 Flor de rio (nuevo)
+🔹 Flor de rio 
 
 Se obtiene de una infusion de manzana dorada, asi mismo la infusion de manzana dorada se consigue con savia de flor de rio y manzana dorada, la savia de flor de rio con 3 flores de rio, 3 frascos para muestra y una botella de vidrio. Una vez cinseguida la infusion de manzana dorada, vasta con colocar un vial vacio junto esta infusion y creara la dosis de manzana dorada.
 
@@ -130,9 +146,38 @@ Al usarla, ganaras las propiedades de manzana dorada, si entras en contacto con 
 
 Los viales son pequeños frascos de material concentrado.
 
-- Vial (nuevo)
-- Vial con tinte oscuros (nuevo)
-
-
+- Vial 
+- Vial con tinte oscuros 
 
 </details>
+
+# Comerciante (nuevo)
+
+<details>
+
+🔹El comercante de armas aparece cada 20 dias, te vendera cosas a un precio bastante razonable, nuevas armas y herramientas que te ayudaran en la travesia del pantano.
+
+-Escopeta: De corto alcanze con un daño brutal 
+-Vieja Betzy: Cadencia alta para impactar varios enemigos
+-Bendita para matar: Contiene tanto Filo como Castigo
+-Doble distancia: El counter de la escopeta, alto empuje
+-Cartuchos
+-Flechas
+-Mineral 119 
+
+</details>
+
+# Armaduras (nuevo)
+
+<details>
+
+🔹Set de Armadura de Compuesto D (nuevo)
+
+Al equiparlo obtienes un beneficio en los efectos adquiridos, reduce en un 60% la efectividad de los negativos y un 30% de beneficio de los positivos, ademas de inmunidad al compuesto desconocido.
+
+</details>
+
+# Materiales (nuevo)
+
+🔹Lodo Negro (se consigue en el subsuelo del pantano, antes de la deepslate (pizarra profunda), con el, al cocinar el bloque, puedes crar ladrillos, losas, escaleras y muros en un cortapiedras.
+
