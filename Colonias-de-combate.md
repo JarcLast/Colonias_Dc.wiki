@@ -30,12 +30,12 @@ Se crea con cuatro tintes y madera, coloca rojo, azul, verde, negro y un vial, c
 Se crea suelos oscuros con Arena con Grava
 
 Se pueden teñir con Azul, Gris, Morado, Azul, Verde y Cafe, las siguientes variantes: (Nuevo)
--Lana blanca
--Terracota
--Vela
--Cama
--Estandarte
--Si se utiliza con roca extra y ladrillo extra crea las variantes de todos sus colores.
+- Lana blanca
+- Terracota
+- Vela
+- Cama
+- Estandarte
+- Si se utiliza con roca extra y ladrillo extra crea las variantes de todos sus colores.
 
 🔹 Barniz 
 
@@ -157,13 +157,13 @@ Los viales son pequeños frascos de material concentrado.
 
 🔹El comercante de armas aparece cada 20 dias, te vendera cosas a un precio bastante razonable, nuevas armas y herramientas que te ayudaran en la travesia del pantano.
 
--Escopeta: De corto alcanze con un daño brutal 
--Vieja Betzy: Cadencia alta para impactar varios enemigos
--Bendita para matar: Contiene tanto Filo como Castigo
--Doble distancia: El counter de la escopeta, alto empuje
--Cartuchos
--Flechas
--Mineral 119 
+- Escopeta: De corto alcanze con un daño brutal 
+- Vieja Betzy: Cadencia alta para impactar varios enemigos
+- Bendita para matar: Contiene tanto Filo como Castigo
+- Doble distancia: El counter de la escopeta, alto empuje
+- Cartuchos
+- Flechas
+- Mineral 119 
 
 </details>
 
