@@ -1,12 +1,12 @@
 # Bienvenido a Colonias DC 
 
-# Actualizacion 1.0.3 Actualizacion de Primavera (Aun falta por subir)
+# Actualizacion 1.0.4 Actualizacion del Pantano 
 
 
 
 ### Lista de cosas nuevas: 
 
-1. Nueva flora en el desierto (Carrizales y Lentejas de Agua)
+1. Nueva flora en el pantano (Carrizales y Lentejas de Agua)
 2. Lodo Oscuro
 3. Set de Armadura 
 4. Entidad Olvidada
