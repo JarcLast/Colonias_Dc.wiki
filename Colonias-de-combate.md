@@ -179,5 +179,17 @@ Al equiparlo obtienes un beneficio en los efectos adquiridos, reduce en un 60% l
 
 # Materiales (nuevo)
 
+<details>
+
 🔹Lodo Negro (se consigue en el subsuelo del pantano, antes de la deepslate (pizarra profunda), con el, al cocinar el bloque, puedes crar ladrillos, losas, escaleras y muros en un cortapiedras.
+
+</details>
+
+# Entidades
+
+<details>
+
+🔹Entidad Olvidada: Altamente resistente, deberias equiparte bien, contienen un veneno mortal, capaz de asesinar si recibes una herida, debes conseguir la Armadura de Compuesto D
+
+</details>
 
