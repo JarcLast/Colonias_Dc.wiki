@@ -54,7 +54,7 @@ Creado a partir de 1 de arena y 3 de grava, actualmente su unica funcion es para
 </details>
 
 
-# Encantamientos:
+# Encantamientos: (nuevo)
   
 <details>
 
@@ -63,6 +63,7 @@ Material relacionado:
 🔹 Maestria en Geologia
 
 Es un encantamiento exclusivo de los picos, obtenible unicamente por el la torre del mago de minecolonies, romper pizarra profunda y piedra tiene la probabilidad de soltar una geoda, kas geoda aplicados en un cortapiedras genera probabilidades de conseguir recursos extra.
+Ahora se puede conseguir con tradeos. (nuevo)
 
 Obtenibles:
 
@@ -77,6 +78,8 @@ Obtenibles:
 🔹Toque de la primavera 
 
 Este encantamiento es exclusivo de la azada, funciona de manera interactiva con el bloque de podzol de Minecraft Vanilla, ahora podras con el encantamiento harar el bloque como lo haces con la tierra, al colocar polvo de hueso conseguiras flores del juego y ademas de 8 variantes unicas solo obtenibles de este metodo, estas dan mas tintes de lo normal y dos de ellas dan liquidos especiales.
+
+Reduccion de constos con harina de hueso (Nuevo)
 
 Obtenibles:
 
