@@ -9,8 +9,8 @@ Espero su total apoyo, podre seguir trabajando en el proyecto siempre que este m
 Actualizaciones:
 
 #  El pantano <---------- En proceso
-## Mecanicas anti-efectos
-## Material para mejoras
+### Mecanicas anti-efectos
+### Material para mejoras
 
 #  Tierras Invernales 
 #  Bosques y praderas
