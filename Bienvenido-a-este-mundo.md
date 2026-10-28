@@ -10,8 +10,10 @@ Actualizaciones:
 
 #  El pantano <---------- En proceso
 <details>
+
 ### Mecanicas anti-efectos
 ### Material para mejoras
+
 </details>
 
 #  Tierras Invernales 
