@@ -12,8 +12,8 @@
 4. Entidad Olvidada
 5. Mineral 119
 6. Comerciante Errante
-7- Nuevos Crafteos en la Mesa de Tintoreria
-8- Mesa de Tintoreria
+7. Nuevos Crafteos en la Mesa de Tintoreria
+
 
 
 # Mesa de Tintoreria: (nuevo)
