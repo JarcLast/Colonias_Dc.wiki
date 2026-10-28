@@ -13,6 +13,8 @@
 5. Mineral 119
 6. Comerciante Errante
 7. Nuevos Crafteos en la Mesa de Tintoreria
+8. Maestria en Geologia
+9. Toque de la Primavera
 
 
 
