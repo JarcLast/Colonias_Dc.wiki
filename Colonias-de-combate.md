@@ -1,6 +1,6 @@
 # Bienvenido a Colonias DC 
 
-# Actualizacion 1.0.4 Actualizacion del Pantano 
+# Actualizacion del Pantano  1.0.4/1.0.4.1
 
 
 
@@ -156,6 +156,8 @@ Los viales son pequeños frascos de material concentrado.
 <details>
 
 🔹El comercante de armas aparece cada 20 dias, te vendera cosas a un precio bastante razonable, nuevas armas y herramientas que te ayudaran en la travesia del pantano.
+
+El comerciante ahora podra marcar spawn, reduciendo su tasa de apararicion de 20 dias a 10, ademas de defender el sitio por dos dias.
 
 - Escopeta: De corto alcanze con un daño brutal 
 - Vieja Betzy: Cadencia alta para impactar varios enemigos
