@@ -193,7 +193,7 @@ Al equiparlo obtienes un beneficio en los efectos adquiridos, reduce en un 60% l
 
 </details>
 
-# Entidades
+# Entidades (nuevo)
 
 <details>
 
