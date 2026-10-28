@@ -6,4 +6,19 @@ Este mod planea expandir contenido de diferentes areas, agregando cosas nuevas d
 
 Espero su total apoyo, podre seguir trabajando en el proyecto siempre que este motivado, su apoyo es muy importante, informenme de errores y diganme que tal les parece ciertas areas.
 
-El pantano esta en proceso de actualizacion, mecanicas anti-effectos.
+Actualizaciones:
+
+#  El pantano <---------- En proceso
+## Mecanicas anti-efectos
+## Material para mejoras
+
+#  Tierras Invernales 
+#  Bosques y praderas
+#  Ecos del Subsuelo
+#  Salvacion del Nether
+#  Tus Origenes
+#  Paz entre ambos mundos (Skulk)
+#  Cielo y Mar
+#  El despertar del demonio (Entidad de acecho y pelea interactiva)
+#  La intervencion Ender (Se dieron cuenta de tu amenaza)
+#  La batalla final (Espero que tu colonia este preparada)
