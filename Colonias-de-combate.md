@@ -15,6 +15,8 @@
 7. Nuevos Crafteos en la Mesa de Tintoreria
 8. Maestria en Geologia
 9. Toque de la Primavera
+10. Se agregaron variantes de concreto color pastel
+11. Viales claros
 
 
 
@@ -39,6 +41,16 @@ Se pueden teñir con Azul, Gris, Morado, Azul, Verde y Cafe, las siguientes vari
 - Cama
 - Estandarte
 - Si se utiliza con roca extra y ladrillo extra crea las variantes de todos sus colores.
+
+🔹 Vial de tintes claros (nuevo)
+
+Se pueden teñir con Azul, Gris, Morado, Azul, Verde y Cafe, de color claros las siguientes variantes: (Nuevo)
+- Lana blanca
+- Terracota
+- Vela
+- Cama
+- Estandarte
+- si se usa con arena con grava generaras las variantes de concreto color pastel
 
 🔹 Barniz 
 
