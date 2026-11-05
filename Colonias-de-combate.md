@@ -1,6 +1,6 @@
 # Bienvenido a Colonias DC 
 
-# Actualizacion del Pantano  1.0.4/1.0.4.1
+# Actualizacion del Pantano  1.0.4/1.0.4.1/1.0.5
 
 
 
@@ -17,6 +17,7 @@
 9. Toque de la Primavera
 10. Se agregaron variantes de concreto color pastel
 11. Viales claros
+12. Espada de Compuesto D
 
 
 
@@ -187,7 +188,7 @@ El comerciante ahora podra marcar spawn, reduciendo su tasa de apararicion de 20
 
 </details>
 
-# Armaduras (nuevo)
+# Armaduras/armas (nuevo)
 
 <details>
 
@@ -195,13 +196,26 @@ El comerciante ahora podra marcar spawn, reduciendo su tasa de apararicion de 20
 
 Al equiparlo obtienes un beneficio en los efectos adquiridos, reduce en un 60% la efectividad de los negativos y un 30% de beneficio de los positivos, ademas de inmunidad al compuesto desconocido.
 
+🔹Espada de compuesto D (nuevo)
+
+Un arma letal, aplica compuesto desconocido, un veneno antiguo que correra por tu sangre, lo bueno esque tu parte divina puede con el
+
 </details>
 
-# Materiales (nuevo)
+# Materiales de consruccion (nuevo)
 
 <details>
 
 🔹Lodo Negro (se consigue en el subsuelo del pantano, antes de la deepslate (pizarra profunda), con el, al cocinar el bloque, puedes crar ladrillos, losas, escaleras y muros en un cortapiedras.
+
+</details>
+
+# Minerales (nuevo)
+
+<details>
+🔹 Mineral de compuesto 119: Altamente toxico, pero parece reaccionar con la magia, sellando e interactuando con ella
+
+🔹 Mineral Heredado: Poximamente
 
 </details>
 
