@@ -19,8 +19,10 @@ Actualizaciones:
 #  Bosques  <---------- 70% terminado
 
 <details>
+
 ### Categoria heredada
 ### flora
+
 </details>
 
 #  selvas 
