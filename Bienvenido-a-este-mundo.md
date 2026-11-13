@@ -11,8 +11,10 @@ Actualizaciones:
 #  El pantano <---------- 80% terminado
 <details>
 
+### Control magico
 ### Mecanicas anti-efectos
 ### Material para mejoras
+### Mejora magica (manipulacion de magia END) <----- Ultimo desarrollo
 
 </details>
 
