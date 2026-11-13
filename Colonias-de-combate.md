@@ -207,10 +207,10 @@ Un arma letal, aplica compuesto desconocido, un veneno antiguo que correra por t
 # Minerales (nuevo)
 
 <details>
-🔹 Mineral de compuesto 119: Altamente toxico, pero parece reaccionar con la magia, sellando e interactuando con ella
+🔹 Mineral de compuesto 119: Altamente toxico, pero parece reaccionar con la magia, sellando e interactuando con ella SOLO SE GENERA EN PANTANOS
 
-🔹 Mineral Heredado: Funciona como material que altera las propiedades de almacenamiento, los cofres hechos con este material permiten mayor cantidad de almacenamiento.
-
+🔹 Mineral Heredado: Funciona como material que altera las propiedades de almacenamiento, los cofres hechos con este material permiten mayor cantidad de almacenamiento. SOLO SE GENERA EN BOSQUES
+ 
 </details>
 
 # Entidades 
