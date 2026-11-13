@@ -6,18 +6,10 @@
 
 ### Lista de cosas nuevas: 
 
-1. Nueva flora en el pantano (Carrizales y Lentejas de Agua)
-2. Lodo Oscuro
-3. Set de Armadura 
-4. Entidad Olvidada
-5. Mineral 119
-6. Comerciante Errante
-7. Nuevos Crafteos en la Mesa de Tintoreria
-8. Maestria en Geologia
-9. Toque de la Primavera
-10. Se agregaron variantes de concreto color pastel
-11. Viales claros
-12. Espada de Compuesto D
+1. Mineral heredado (nuevo)
+2. Categoria heredado (nueo)
+ 
+
 
 
 
