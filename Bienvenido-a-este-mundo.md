@@ -8,7 +8,7 @@ Espero su total apoyo, podre seguir trabajando en el proyecto siempre que este m
 
 Actualizaciones:
 
-#  El pantano <---------- En proceso
+#  El pantano <---------- 80% terminado
 <details>
 
 ### Mecanicas anti-efectos
@@ -16,7 +16,7 @@ Actualizaciones:
 
 </details>
 
-#  Bosques
+#  Bosques  <---------- 70% terminado
 
 <details>
 ### Categoria heredada
