@@ -194,13 +194,13 @@ Un arma letal, aplica compuesto desconocido, un veneno antiguo que correra por t
 
 </details>
 
-# Materiales de consruccion (nuevo)
+# Materiales de construccion (nuevo)
 
 <details>
 
 🔹Lodo Negro (se consigue en el subsuelo del pantano, antes de la deepslate (pizarra profunda), con el, al cocinar el bloque, puedes crar ladrillos, losas, escaleras y muros en un cortapiedras.
 
-🔹 Maetial heredado: Un material diseñado para armonizar con la naturaleza del bosque, agrega bastantes variantes como librerias, cristales, losas, muros o escaleras, normalmente fue diseñado para construir debajo de la tierra, pero con la imaginacion correcta, puedes hacer grandes cosas, incluye variantes deterioradas, por si gustas hacer una parte tetrica hacia las cuevas. 
+🔹 Material heredado: Un material diseñado para armonizar con la naturaleza del bosque, agrega bastantes variantes como librerias, cristales, losas, muros o escaleras, normalmente fue diseñado para construir debajo de la tierra, pero con la imaginacion correcta, puedes hacer grandes cosas, incluye variantes deterioradas, por si gustas hacer una parte tetrica hacia las cuevas. 
 
 </details>
 
