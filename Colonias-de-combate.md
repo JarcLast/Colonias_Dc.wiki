@@ -13,7 +13,7 @@
 
 
 
-# Mesa de Tintoreria: (nuevo)
+# Mesa de Tintoreria: 
 
 <details>
 
@@ -35,7 +35,7 @@ Se pueden teñir con Azul, Gris, Morado, Azul, Verde y Cafe, las siguientes vari
 - Estandarte
 - Si se utiliza con roca extra y ladrillo extra crea las variantes de todos sus colores.
 
-🔹 Vial de tintes claros (nuevo)
+🔹 Vial de tintes claros 
 
 Se pueden teñir con Azul, Gris, Morado, Azul, Verde y Cafe, de color claros las siguientes variantes: (Nuevo)
 - Lana blanca
@@ -59,7 +59,7 @@ Creado a partir de 1 de arena y 3 de grava, actualmente su unica funcion es para
 </details>
 
 
-# Encantamientos: (nuevo)
+# Encantamientos: 
   
 <details>
 
@@ -68,7 +68,7 @@ Material relacionado:
 🔹 Maestria en Geologia
 
 Es un encantamiento exclusivo de los picos, obtenible unicamente por el la torre del mago de minecolonies, romper pizarra profunda y piedra tiene la probabilidad de soltar una geoda, kas geoda aplicados en un cortapiedras genera probabilidades de conseguir recursos extra.
-Ahora se puede conseguir con tradeos. (nuevo)
+Ahora se puede conseguir con tradeos. 
 
 Obtenibles:
 
@@ -84,7 +84,7 @@ Obtenibles:
 
 Este encantamiento es exclusivo de la azada, funciona de manera interactiva con el bloque de podzol de Minecraft Vanilla, ahora podras con el encantamiento harar el bloque como lo haces con la tierra, al colocar polvo de hueso conseguiras flores del juego y ademas de 8 variantes unicas solo obtenibles de este metodo, estas dan mas tintes de lo normal y dos de ellas dan liquidos especiales.
 
-Reduccion de constos con harina de hueso (Nuevo)
+Reduccion de constos con harina de hueso 
 
 Obtenibles:
 
@@ -162,7 +162,7 @@ Los viales son pequeños frascos de material concentrado.
 
 </details>
 
-# Comerciante (nuevo)
+# Comerciante 
 
 <details>
 
@@ -180,15 +180,15 @@ El comerciante ahora podra marcar spawn, reduciendo su tasa de apararicion de 20
 
 </details>
 
-# Armaduras/armas (nuevo)
+# Armaduras/armas 
 
 <details>
 
-🔹Set de Armadura de Compuesto D (nuevo)
+🔹Set de Armadura de Compuesto D 
 
 Al equiparlo obtienes un beneficio en los efectos adquiridos, reduce en un 60% la efectividad de los negativos y un 30% de beneficio de los positivos, ademas de inmunidad al compuesto desconocido.
 
-🔹Espada de compuesto D (nuevo)
+🔹Espada de compuesto D 
 
 Un arma letal, aplica compuesto desconocido, un veneno antiguo que correra por tu sangre, lo bueno esque tu parte divina puede con el
 
@@ -213,7 +213,7 @@ Un arma letal, aplica compuesto desconocido, un veneno antiguo que correra por t
 
 </details>
 
-# Entidades (nuevo)
+# Entidades 
 
 <details>
 
