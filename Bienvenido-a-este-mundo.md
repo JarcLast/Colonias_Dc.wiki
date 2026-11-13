@@ -16,8 +16,15 @@ Actualizaciones:
 
 </details>
 
+#  Bosques
+
+<details>
+### Categoria heredada
+### flora
+</details>
+
 #  Tierras Invernales 
-#  Bosques y praderas
+#  Praderas
 #  Ecos del Subsuelo
 #  Salvacion del Nether
 #  Tus Origenes
