@@ -200,6 +200,8 @@ Un arma letal, aplica compuesto desconocido, un veneno antiguo que correra por t
 
 🔹Lodo Negro (se consigue en el subsuelo del pantano, antes de la deepslate (pizarra profunda), con el, al cocinar el bloque, puedes crar ladrillos, losas, escaleras y muros en un cortapiedras.
 
+🔹 Maetial heredado: Un material diseñado para armonizar con la naturaleza del bosque, agrega bastantes variantes como librerias, cristales, losas, muros o escaleras, normalmente fue diseñado para construir debajo de la tierra, pero con la imaginacion correcta, puedes hacer grandes cosas, incluye variantes deterioradas, por si gustas hacer una parte tetrica hacia las cuevas. 
+
 </details>
 
 # Minerales (nuevo)
@@ -207,7 +209,7 @@ Un arma letal, aplica compuesto desconocido, un veneno antiguo que correra por t
 <details>
 🔹 Mineral de compuesto 119: Altamente toxico, pero parece reaccionar con la magia, sellando e interactuando con ella
 
-🔹 Mineral Heredado: Poximamente
+🔹 Mineral Heredado: Funciona como material que altera las propiedades de almacenamiento, los cofres hechos con este material permiten mayor cantidad de almacenamiento.
 
 </details>
 
