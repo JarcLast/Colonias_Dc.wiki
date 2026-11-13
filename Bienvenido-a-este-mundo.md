@@ -9,6 +9,7 @@ Espero su total apoyo, podre seguir trabajando en el proyecto siempre que este m
 Actualizaciones:
 
 #  El pantano <---------- 80% terminado
+
 <details>
 
 ### Control magico
