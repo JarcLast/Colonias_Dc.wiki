@@ -1,6 +1,6 @@
 # Bienvenido a Colonias DC 
 
-# Actualizacion del Pantano  1.0.4/1.0.4.1/1.0.5
+# Actualizacion del Bosque  1.0.6
 
 
 
