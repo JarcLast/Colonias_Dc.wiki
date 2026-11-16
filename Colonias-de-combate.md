@@ -178,6 +178,7 @@ Los viales son pequeños frascos de material concentrado.
 
 - Vial 
 - Vial con tinte oscuros 
+- Vial con tintes claros
 
 </details>
 
