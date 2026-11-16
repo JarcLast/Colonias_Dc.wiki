@@ -19,7 +19,7 @@ Actualizaciones:
 
 </details>
 
-#  Bosques  <---------- 70% terminado
+#  Bosques  <---------- 80% terminado
 
 <details>
 
@@ -39,4 +39,4 @@ Actualizaciones:
 #  Cielo y Mar
 #  El despertar del demonio (Entidad de acecho y pelea interactiva)
 #  La intervencion Ender (Se dieron cuenta de tu amenaza)
-#  La batalla final (Espero que tu colonia este preparada)
+#  La batalla final (Espero que tu colonia este preparada o espero que entiendieras que tu mundo esta preparado)
