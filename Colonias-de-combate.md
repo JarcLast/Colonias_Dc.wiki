@@ -51,10 +51,12 @@ Se pueden teñir con Azul, Gris, Morado, Azul, Verde y Cafe, de color claros las
 - Estandarte
 - si se usa con arena con grava generaras las variantes de concreto color pastel
 
-🔹 Barniz 
+🔹 Barniz para roble
 
 Creado a partir de Savia del Desierto y redstone
-se utiliza para barnizar tablones de robles, tiene una variante para la estanteria de libros, se crea con su propia madera barnizada y tres libros.
+se utiliza para barnizar tablones de robles, tiene una variante para la estanteria de libros, se crea con su propia madera barnizada y tres libros como se hace en vanilla normalmente
+
+Las maderas barnizadas no se pueden quemar.
 
 🔹 Arena con grava 
 
