@@ -8,6 +8,8 @@
 
 1. Mineral heredado (nuevo)
 2. Categoria heredado (nueo)
+3. Horno heredado (nueo)
+4. Almacenamiento Heredado (nueo)
  
 
 
