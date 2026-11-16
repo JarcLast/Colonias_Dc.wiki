@@ -7,8 +7,8 @@
 ### Lista de cosas nuevas: 
 
 1. Mineral heredado (nuevo)
-2. Categoria heredado (nueo)
-3. Horno heredado (nueo)
+2. Categoria heredado (nuevo)
+3. Horno heredado (nuevo)
 4. Almacenamiento Heredado (nueo)
  
 
