@@ -19,7 +19,9 @@
 
 <details>
 
-##🔹Mesa de Tintoreria
+## 🔹Mesa de Tintoreria
+<details>
+
 
 Aqui es donde se realizaran difentes variantes de bloques, necesitaras viales de tinte, faciles de crear pero que clasifican exactamente que tonalidad quieres de tus bloques.
 
@@ -58,7 +60,8 @@ se utiliza para barnizar tablones de robles, tiene una variante para la estanter
 
 Creado a partir de 1 de arena y 3 de grava, actualmente su unica funcion es para crear bloques en la mesa de Tintoreria, tambien puede colocarse en el suelo, tiene una textura retro, similar a los bloques antiguos de Minecraft.
 
-🔹 Suelos osacuros, actualmente 13 variantes. 
+🔹 Suelos osacuros, actualmente 13 variantes.
+</details> 
 
 </details>
 
