@@ -63,6 +63,18 @@ Creado a partir de 1 de arena y 3 de grava, actualmente su unica funcion es para
 🔹 Suelos osacuros, actualmente 13 variantes.
 </details> 
 
+## 🔹Categoria Heredada
+
+<details>
+
+🔹Horno Heredado: Los hornos heredados contienen un slot de **12 espacios** dando 768 de material acumulable, la eficiencia tambien aumenta, normalmente los hornos tardan 9 segundos en procesar ahora el resultado es a 7
+
+🔹Cofre Heredado: La cantidad de slots ahora son de **64 espacios** dando una capacidad de 4096 de material acumulable.
+
+🔹Cofre doble: La cantidad de slots ahora son de **104 espacios** dando una capacidad de 6656 de material acumulable.
+
+</details>
+
 </details>
 
 
