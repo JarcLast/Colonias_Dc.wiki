@@ -15,7 +15,7 @@
 
 
 
-# Bloque funcionales: 
+# Bloque funcionales: (nuevo)
 
 <details>
 
