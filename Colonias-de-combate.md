@@ -15,9 +15,11 @@
 
 
 
-# Mesa de Tintoreria: 
+# Bloque funcionales: 
 
 <details>
+
+##🔹Mesa de Tintoreria
 
 Aqui es donde se realizaran difentes variantes de bloques, necesitaras viales de tinte, faciles de crear pero que clasifican exactamente que tonalidad quieres de tus bloques.
 
