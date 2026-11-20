@@ -9,11 +9,12 @@
 1. Mineral heredado (nuevo)
 2. Categoria heredado (nuevo)
 3. Horno heredado (nuevo)
-4. Almacenamiento Heredado (nueo)
+4. Almacenamiento Heredado (nuevo)
+5. Flor Amancay (nuevo)
+6. Cesped nuevo (nuevo)
+7. Nuevo disco (nuevo)
+8. Generación del bosque (nuevo)
  
-
-
-
 
 # Bloque funcionales: (nuevo)
 
@@ -118,7 +119,7 @@ Obtenibles:
 - Arbusto florecido 
 - Pequeña flor de rio 
 - Flor de la pradera 
-- Carrizales (Nuevo)
+- Carrizales 
 
  > Minecraft Vanilla
 - Girasol
@@ -138,6 +139,12 @@ Obtenibles:
 - Margarita (Oxeye Daisy)
 - Aciano (Cornflower)
 - Lirio del valle
+
+> Otras flores/plantas
+- Amancay (nuevo)
+- Hongo tipo Macroletopia (nuevo)
+- cesped corto (nuevo)
+- Cesped mediano (nuevo)
 
 </details>
 
