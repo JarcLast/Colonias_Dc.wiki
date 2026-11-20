@@ -1,6 +1,6 @@
 # Bienvenido a Colonias DC 
 
-# Actualizacion del Bosque  1.0.6
+# Actualizacion del Bosque  1.0.6/1.0.6.1/1.0.6.2
 
 
 
