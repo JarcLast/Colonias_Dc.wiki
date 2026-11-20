@@ -14,9 +14,11 @@
 6. Cesped nuevo (nuevo)
 7. Nuevo disco (nuevo)
 8. Generación del bosque (nuevo)
- 
+ Los bosque ahora generan mas cesped y una flor nueva, junto con un tipo de hongo macroletopia, usalo con un cuenco/bowl para crear estofado de hongos!
 
 # Bloque funcionales: (nuevo)
+<img width="1920" height="1080" alt="2026-11-19_18 57 20" src="https://github.com/user-attachments/assets/fc14e8e8-b2ee-4a4a-9eed-b6fb3bdd007f" />
+
 
 <details>
 
