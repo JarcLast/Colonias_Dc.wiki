@@ -40,4 +40,4 @@ Actualizaciones:
 #  Cielo y Mar
 #  El despertar del demonio (Entidad de acecho y pelea interactiva)
 #  La intervencion Ender (Se dieron cuenta de tu amenaza)
-#  La batalla final (Espero que tu colonia este preparada o espero que entiendieras que tu mundo esta preparado)
+#  La batalla final (Espero que tu colonia este preparada o espero que tu mundo esta preparado)
